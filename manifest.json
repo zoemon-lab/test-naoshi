@@ -1,0 +1,27 @@
+{
+  "name": "テストナオシ｜テスト直しのふりかえり",
+  "short_name": "テストナオシ",
+  "description": "先生が問題（番号・配点・単元）を登録して生徒用リンク（QR）を配ります。生徒は自分の端末で、問題ごとに ○・△・✕ をつけ、まちがえた問題はまちがいの種類（計算ミス／問題の読みまちがい／書き方・単位／覚えていない／考え方がわからない／時間が",
+  "id": "/test-naoshi/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#c2410c",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
